@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "eu5-mcp": {
+      "command": "D:/Games/eu5-mcp/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "eu5_mcp",
+        "--save",
+        "D:/Games/Saves/Campaign.eu5"
+      ]
+    }
+  }
+}

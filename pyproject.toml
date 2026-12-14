@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.25,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "eu5-mcp"
+description = "EU5 MCP server for Windows single-player. Read local country and economy snapshots, then navigate the live game with guarded keyboard and mouse controls."
+version = "0.1.0"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+dependencies = ["mcp>=1.26,<2", "Pillow>=11.3,<14", "pywin32>=308; sys_platform == 'win32'"]
+
+[project.optional-dependencies]
+test = []
+
+[project.scripts]
+eu5-mcp = "eu5_mcp.server:main"
+
+[project.urls]
+Repository = "https://github.com/milddrunker/eu5-mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eu5_mcp"]
+
+[tool.ruff]
+line-length = 104
